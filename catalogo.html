@@ -375,26 +375,29 @@
       position: relative;
       z-index: 2;
       width: 100%;
-      padding-top: clamp(1.25rem, 3vw, 1.85rem);
-      padding-bottom: clamp(1.15rem, 2.2vw, 1.6rem);
+      padding-block: 1rem;
     }
 
     .cat-hero-top {
+      display: none;
+    }
+
+    .cat-hero-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 0.75rem;
-      margin-bottom: 0.65rem;
+      gap: 0.75rem 1.25rem;
     }
 
     .inline-back-link {
       display: inline-flex;
       align-items: center;
       gap: 0.4rem;
-      padding: 0.35rem 0.75rem;
-      font-size: 0.74rem;
+      flex-shrink: 0;
+      padding: 0.4rem 0.8rem;
+      font-size: 0.76rem;
       font-weight: 500;
-      color: rgba(255, 255, 255, 0.88);
+      color: rgba(255, 255, 255, 0.9);
       background: rgba(255, 255, 255, 0.08);
       border: 1px solid rgba(255, 255, 255, 0.18);
       border-radius: 8px;
@@ -408,14 +411,6 @@
       box-shadow: var(--glow-accent-xs);
     }
 
-    .cat-hero-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 0.5rem 1.25rem;
-    }
-
     .breadcrumb {
       display: inline-flex;
       align-items: center;
@@ -425,7 +420,6 @@
       letter-spacing: 0.1em;
       text-transform: uppercase;
       color: rgba(255, 255, 255, 0.64);
-      margin-bottom: 0.4rem;
     }
 
     .breadcrumb a:hover {
@@ -438,19 +432,47 @@
 
     .cat-hero-title {
       font-family: var(--font-display);
-      font-size: clamp(1.65rem, 3.4vw, 2.6rem);
+      font-size: clamp(1.35rem, 3.4vw, 2.6rem);
       font-weight: 500;
-      line-height: 1.08;
+      line-height: 1.1;
       letter-spacing: -0.025em;
       color: var(--color-white);
     }
 
     .cat-hero-count {
+      display: none;
       font-size: 0.78rem;
       font-weight: 500;
       letter-spacing: 0.06em;
       text-transform: uppercase;
       color: rgba(255, 255, 255, 0.72);
+    }
+
+    @media (min-width: 640px) {
+      .cat-hero-content {
+        padding-top: clamp(1.35rem, 3vw, 1.85rem);
+        padding-bottom: clamp(1.2rem, 2.2vw, 1.6rem);
+      }
+
+      .cat-hero-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+        margin-bottom: 0.65rem;
+      }
+
+      .cat-hero-row {
+        align-items: baseline;
+      }
+
+      .cat-hero-row .inline-back-link {
+        display: none;
+      }
+
+      .cat-hero-count {
+        display: inline;
+      }
     }
 
     .cat-hero-count strong {
@@ -645,6 +667,171 @@
       color: var(--color-dark);
       border-color: var(--color-accent);
       font-weight: 600;
+      box-shadow: var(--glow-accent-xs);
+    }
+
+    /* ==========================================================================
+       TAMBIÉN TE PUEDE INTERESAR (Categorías relacionadas)
+       ========================================================================== */
+    .related-section {
+      padding-block: clamp(2.5rem, 5vw, 4rem) clamp(4.5rem, 8vw, 6rem);
+      border-top: 1px solid var(--color-border);
+      background: var(--color-bg-alt);
+    }
+
+    .related-header {
+      margin-bottom: clamp(1.25rem, 2.5vw, 2rem);
+    }
+
+    .related-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.45rem, 3vw, 2.25rem);
+      font-weight: 500;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      color: var(--color-text);
+    }
+
+    .related-subtitle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-top: 0.55rem;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--color-text-muted);
+    }
+
+    .related-subtitle::before {
+      content: '';
+      width: 22px;
+      height: 1.5px;
+      background: var(--color-accent);
+      box-shadow: 0 0 10px rgba(255, 85, 0, 0.55);
+    }
+
+    .related-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(0.75rem, 2vw, 1.25rem);
+    }
+
+    @media (min-width: 768px) {
+      .related-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    .related-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      aspect-ratio: 4 / 3;
+      padding: clamp(0.75rem, 1.5vw, 1rem);
+      background: #121212;
+      color: var(--color-white);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      isolation: isolate;
+      transition: transform 0.4s var(--ease-out), border-color var(--transition), box-shadow 0.4s var(--ease-out);
+    }
+
+    .related-card::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--color-accent) 0%, var(--color-accent-bright) 100%);
+      box-shadow: 0 0 12px rgba(255, 85, 0, 0.9);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s var(--ease-out);
+      z-index: 3;
+    }
+
+    .related-card:hover {
+      border-color: var(--color-accent);
+      transform: translateY(-4px);
+      box-shadow: 0 18px 36px rgba(17, 17, 17, 0.16), 0 0 22px rgba(255, 85, 0, 0.22);
+    }
+
+    .related-card:hover::after {
+      transform: scaleX(1);
+    }
+
+    .related-card-media {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .related-card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(18%) brightness(0.84);
+      transition: transform 0.65s var(--ease-out), filter 0.4s var(--ease-out);
+    }
+
+    .related-card:hover .related-card-media img {
+      transform: scale(1.08);
+      filter: grayscale(0%) brightness(0.95);
+    }
+
+    .related-card-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        radial-gradient(80% 70% at 15% 100%, rgba(255, 85, 0, 0.22) 0%, transparent 62%),
+        linear-gradient(180deg, rgba(10, 10, 10, 0.25) 0%, rgba(10, 10, 10, 0.88) 100%);
+      pointer-events: none;
+    }
+
+    .related-card-bottom {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+
+    .related-card-name {
+      font-family: var(--font-display);
+      font-size: clamp(0.88rem, 1.35vw, 1.05rem);
+      font-weight: 600;
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+      color: var(--color-white);
+    }
+
+    .related-card-arrow {
+      flex-shrink: 0;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: var(--color-white);
+      transition: transform 0.35s var(--ease-out), background-color var(--transition), border-color var(--transition), color var(--transition), box-shadow var(--transition);
+    }
+
+    .related-card:hover .related-card-arrow {
+      background: var(--color-accent);
+      border-color: var(--color-accent);
+      color: var(--color-dark);
+      transform: translate(2px, -2px);
       box-shadow: var(--glow-accent-xs);
     }
 
@@ -1026,6 +1213,13 @@
         </div>
         <div class="cat-hero-row">
           <h1 class="cat-hero-title" id="catHeroTitle">Catálogo completo</h1>
+          <a href="index.html#catalogo" class="inline-back-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            <span>Volver</span>
+          </a>
           <span class="cat-hero-count" id="resultsCount"></span>
         </div>
       </div>
@@ -1034,6 +1228,16 @@
     <section class="catalog-main">
       <div class="container">
         <div class="products-grid" id="productsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="related-section" aria-labelledby="relatedHeading">
+      <div class="container">
+        <div class="related-header">
+          <h2 class="related-title" id="relatedHeading">También te puede interesar</h2>
+          <p class="related-subtitle">Categorías relacionadas para tu obra</p>
+        </div>
+        <div class="related-grid" id="relatedGrid"></div>
       </div>
     </section>
   </main>
@@ -1318,10 +1522,48 @@
         window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener,noreferrer');
       });
 
+      const RELATED_MAP = {
+        cementos: ['aridos', 'ladrillos', 'hierros', 'varios'],
+        ladrillos: ['cementos', 'aridos', 'hierros', 'herramientas'],
+        aridos: ['cementos', 'ladrillos', 'hierros', 'herramientas'],
+        hierros: ['cementos', 'aridos', 'ladrillos', 'techos'],
+        sanitarios: ['varios', 'herramientas', 'cementos', 'ladrillos'],
+        herramientas: ['cementos', 'ladrillos', 'hierros', 'varios'],
+        techos: ['hierros', 'varios', 'herramientas', 'cementos'],
+        varios: ['cementos', 'techos', 'sanitarios', 'ladrillos'],
+        all: ['cementos', 'ladrillos', 'hierros', 'techos']
+      };
+
+      const renderRelatedCategories = () => {
+        const relatedIds = RELATED_MAP[currentCat] || CATEGORIES.filter((c) => c.id !== currentCat).slice(0, 4).map((c) => c.id);
+        const relatedCats = relatedIds
+          .map((id) => CATEGORIES.find((c) => c.id === id))
+          .filter(Boolean);
+
+        $('#relatedGrid').innerHTML = relatedCats.map((cat) => `
+          <a href="catalogo.html?cat=${encodeURIComponent(cat.id)}" class="related-card" aria-label="Ver categoría ${cat.name}">
+            <div class="related-card-media">
+              <img src="${cat.img}" alt="${cat.name}" loading="lazy" width="600" height="450" />
+            </div>
+            <div class="related-card-scrim" aria-hidden="true"></div>
+            <div class="related-card-bottom">
+              <span class="related-card-name">${cat.name}</span>
+              <span class="related-card-arrow" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </span>
+            </div>
+          </a>
+        `).join('');
+      };
+
       $('#currentYear').textContent = new Date().getFullYear();
       updateQuoteBadge();
       renderHero();
       renderProducts();
+      renderRelatedCategories();
     })();
   </script>
 </body>
