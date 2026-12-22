@@ -14,56 +14,56 @@ window.VERTICE_DATA = (() => {
       num: '01',
       name: 'Cementos y cales',
       tagline: 'Ligantes hidráulicos certificados para hormigón estructural, mampostería y terminaciones.',
-      img: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=900&q=80'
+      img: 'assets/categories/cementos.jpg'
     },
     {
       id: 'ladrillos',
       num: '02',
       name: 'Ladrillos y bloques',
       tagline: 'Mampostería cerámica, común y bloques de hormigón de alta precisión dimensional.',
-      img: 'https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=900&q=80'
+      img: 'assets/categories/ladrillos.jpg'
     },
     {
       id: 'aridos',
       num: '03',
       name: 'Arena y piedra',
       tagline: 'Áridos seleccionados a granel o en bolsón para hormigones, revoques y bases.',
-      img: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80'
+      img: 'assets/categories/aridos.jpg'
     },
     {
       id: 'hierros',
       num: '04',
       name: 'Hierros y mallas',
       tagline: 'Acero nervurado ADN 420, mallas electrosoldadas y alambres para estructuras seguras.',
-      img: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=80'
+      img: 'assets/categories/hierros.jpg'
     },
     {
       id: 'sanitarios',
       num: '05',
       name: 'Sanitarios y plomería',
       tagline: 'Conducción de agua fría/caliente, desagües cloacales y almacenamiento tricapa.',
-      img: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=80'
+      img: 'assets/categories/sanitarios.jpg'
     },
     {
       id: 'herramientas',
       num: '06',
       name: 'Herramientas',
       tagline: 'Equipamiento de obra pesada, medición láser y herramientas manuales profesionales.',
-      img: 'https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=900&q=80'
+      img: 'assets/categories/herramientas.jpg'
     },
     {
       id: 'techos',
       num: '07',
       name: 'Techos y chapas',
       tagline: 'Cubiertas cincalum, perfilería galvanizada y aislación termoacústica de alto rendimiento.',
-      img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80'
+      img: 'assets/categories/techos.jpg'
     },
     {
       id: 'varios',
       num: '08',
       name: 'Materiales varios',
       tagline: 'Adhesivos técnicos, impermeabilizantes, membranas y aditivos para cada etapa de obra.',
-      img: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80'
+      img: 'assets/categories/varios.jpg'
     }
   ];
 
