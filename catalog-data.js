@@ -69,7 +69,7 @@ window.VERTICE_DATA = (() => {
 
   const PRODUCTS = [
     // Cementos y cales
-    { id: 'p1', cat: 'cementos', name: 'Cemento Portland CPC40', desc: 'Bolsa de alta resistencia para hormigones estructurales, losas y columnas.', unit: 'Bolsa 50 kg', price: 12900, img: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80' },
+    { id: 'p1', cat: 'cementos', name: 'Cemento Portland CPC40', desc: 'Bolsa de alta resistencia para hormigones estructurales, losas y columnas.', unit: 'Bolsa 50 kg', price: 12900, img: 'assets/products/p1.jpg' },
     { id: 'p2', cat: 'cementos', name: 'Cal Hidráulica Hidratada', desc: 'Excelente trabajabilidad y retención de agua para revoques y mampostería.', unit: 'Bolsa 25 kg', price: 6400, img: 'https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&w=800&q=80' },
     { id: 'p3', cat: 'cementos', name: 'Cemento de Albañilería', desc: 'Mezcla lista para morteros de asiento, revoques gruesos y carpetas.', unit: 'Bolsa 40 kg', price: 9800, img: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80' },
     { id: 'p25', cat: 'cementos', name: 'Cal Aérea Hidratada Viva', desc: 'Máxima blancura y plasticidad para enlucidos finos y revoques exteriores.', unit: 'Bolsa 25 kg', price: 7900, img: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80' },
@@ -77,7 +77,7 @@ window.VERTICE_DATA = (() => {
     { id: 'p27', cat: 'cementos', name: 'Revoque Premezclado 3 en 1', desc: 'Azotado hidrófugo, grueso y fino en una sola aplicación de alta productividad.', unit: 'Bolsa 30 kg', price: 10500, img: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80' },
 
     // Ladrillos y bloques
-    { id: 'p4', cat: 'ladrillos', name: 'Ladrillo Hueco 12×18×33', desc: 'Cerramientos exteriores e interiores con gran aislación térmica y acústica.', unit: 'Pallet / Unidad', price: 1150, img: 'https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=800&q=80' },
+    { id: 'p4', cat: 'ladrillos', name: 'Ladrillo Hueco 12×18×33', desc: 'Cerramientos exteriores e interiores con gran aislación térmica y acústica.', unit: 'Pallet / Unidad', price: 1150, img: 'assets/products/p4.jpg' },
     { id: 'p5', cat: 'ladrillos', name: 'Ladrillo Común Seleccionado', desc: 'Ideal para muros portantes, cimientos y arquitectura a la vista.', unit: 'Mil / Unidad', price: 320, img: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80' },
     { id: 'p6', cat: 'ladrillos', name: 'Bloque de Hormigón 19×19×39', desc: 'Precisión dimensional y máxima resistencia estructural para obra rápida.', unit: 'Unidad', price: 1950, img: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80' },
     { id: 'p28', cat: 'ladrillos', name: 'Ladrillo Hueco 8×18×33', desc: 'Tabiquería interior liviana con excelente rendimiento por metro cuadrado.', unit: 'Pallet / Unidad', price: 890, img: 'https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=800&q=80' },
@@ -85,7 +85,7 @@ window.VERTICE_DATA = (() => {
     { id: 'p30', cat: 'ladrillos', name: 'Bloque Hormigón Celular (HCCA)', desc: 'Aislación térmica superior, corte limpio y rapidez de ejecución en seco.', unit: 'Unidad', price: 4200, img: 'https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&w=800&q=80' },
 
     // Arena y piedra
-    { id: 'p7', cat: 'aridos', name: 'Arena Fina Lavada', desc: 'Libre de arcillas e impurezas para revoques finos y terminaciones.', unit: 'm³ / Bolsón', price: 38500, img: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80' },
+    { id: 'p7', cat: 'aridos', name: 'Arena Fina Lavada', desc: 'Libre de arcillas e impurezas para revoques finos y terminaciones.', unit: 'm³ / Bolsón', price: 38500, img: 'assets/products/p7.jpg' },
     { id: 'p8', cat: 'aridos', name: 'Piedra Partida 6/20', desc: 'Agregado grueso de alta dureza para hormigones elaborados y fundaciones.', unit: 'm³ / Bolsón', price: 54000, img: 'https://images.unsplash.com/photo-1535732759880-bbd5c7265e3f?auto=format&fit=crop&w=800&q=80' },
     { id: 'p9', cat: 'aridos', name: 'Cascote Molido', desc: 'Sub-base compactable para contrapisos y nivelación de terrenos.', unit: 'm³ / Bolsón', price: 29000, img: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80' },
     { id: 'p31', cat: 'aridos', name: 'Arena Gruesa de Río', desc: 'Granulometría ideal para hormigones estructurales, carpetas y morteros.', unit: 'm³ / Bolsón', price: 36500, img: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80' },
@@ -93,7 +93,7 @@ window.VERTICE_DATA = (() => {
     { id: 'p33', cat: 'aridos', name: 'Tosca Seleccionada', desc: 'Suelo seleccionado para rellenos estructurales y nivelación de plateas.', unit: 'm³ / Camión', price: 24500, img: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80' },
 
     // Hierros y mallas
-    { id: 'p10', cat: 'hierros', name: 'Hierro ADN 420 Ø 12mm', desc: 'Barras nervuradas de acero certificadas para estructuras sismorresistentes.', unit: 'Barra 12 m', price: 22800, img: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80' },
+    { id: 'p10', cat: 'hierros', name: 'Hierro ADN 420 Ø 12mm', desc: 'Barras nervuradas de acero certificadas para estructuras sismorresistentes.', unit: 'Barra 12 m', price: 22800, img: 'assets/products/p10.jpg' },
     { id: 'p11', cat: 'hierros', name: 'Malla Electrosoldada 15×15', desc: 'Refuerzo de acero para plateas, contrapisos y losas de hormigón.', unit: 'Paño 2.4×6 m', price: 46500, img: 'https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&w=800&q=80' },
     { id: 'p12', cat: 'hierros', name: 'Alambre Recocido N° 16', desc: 'Flexibilidad superior para atado de armaduras y encofrados.', unit: 'Rollo / kg', price: 4900, img: 'https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=800&q=80' },
     { id: 'p34', cat: 'hierros', name: 'Hierro ADN 420 Ø 8mm', desc: 'Barras de acero nervurado para estribos, encadenados y vigas livianas.', unit: 'Barra 12 m', price: 11400, img: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80' },
@@ -101,7 +101,7 @@ window.VERTICE_DATA = (() => {
     { id: 'p36', cat: 'hierros', name: 'Clavos Punta París 2½"', desc: 'Acero templado de alta resistencia para encofrados y carpintería de obra.', unit: 'Bolsa 1 kg', price: 5600, img: 'https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=800&q=80' },
 
     // Sanitarios y plomería
-    { id: 'p13', cat: 'sanitarios', name: 'Sistema Termofusión Agua', desc: 'Caños y accesorios en polipropileno virgen para agua fría y caliente.', unit: 'Tira 4 m', price: 13400, img: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80' },
+    { id: 'p13', cat: 'sanitarios', name: 'Sistema Termofusión Agua', desc: 'Caños y accesorios en polipropileno virgen para agua fría y caliente.', unit: 'Tira 4 m', price: 13400, img: 'assets/products/p13.jpg' },
     { id: 'p14', cat: 'sanitarios', name: 'Caño Desagüe Cloacal Ø 110', desc: 'Línea reforzada con junta elástica de alta estanqueidad.', unit: 'Tira 4 m', price: 21500, img: 'https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=800&q=80' },
     { id: 'p15', cat: 'sanitarios', name: 'Tanque Tricapa 1000 L', desc: 'Protección UV, capa antibacterial interior y tapa hermética.', unit: 'Unidad', price: 189000, img: 'https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=800&q=80' },
     { id: 'p37', cat: 'sanitarios', name: 'Cámara de Inspección 60×60', desc: 'Base y aros premoldeados de hormigón o polipropileno con tapa reforzada.', unit: 'Kit completo', price: 64000, img: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80' },
@@ -117,7 +117,7 @@ window.VERTICE_DATA = (() => {
     { id: 'p42', cat: 'herramientas', name: 'Regla de Aluminio 2.5 m', desc: 'Perfil reforzado para fratasado, nivelación de carpetas y revoques.', unit: 'Unidad', price: 34200, img: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80' },
 
     // Techos y chapas
-    { id: 'p19', cat: 'techos', name: 'Chapa Cincalum Trapezoidal C25', desc: 'Excelente resistencia a la corrosión y máxima rigidez estructural.', unit: 'Metro lineal', price: 16400, img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80' },
+    { id: 'p19', cat: 'techos', name: 'Chapa Cincalum Trapezoidal C25', desc: 'Excelente resistencia a la corrosión y máxima rigidez estructural.', unit: 'Metro lineal', price: 16400, img: 'assets/products/p19.jpg' },
     { id: 'p20', cat: 'techos', name: 'Aislante Térmico Lana de Vidrio', desc: 'Rollo con foil de aluminio para cubiertas livianas y cielorrasos.', unit: 'Rollo 1.2×18 m', price: 78500, img: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80' },
     { id: 'p21', cat: 'techos', name: 'Perfil C Galvanizado 100×50', desc: 'Estructura liviana de alta durabilidad para techos y entrepisos.', unit: 'Barra 6 m', price: 49800, img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80' },
     { id: 'p43', cat: 'techos', name: 'Chapa Prepintada Negra C25', desc: 'Terminación arquitectónica mate con protección anticorrosiva superior.', unit: 'Metro lineal', price: 21900, img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80' },
@@ -142,7 +142,7 @@ window.VERTICE_DATA = (() => {
       desc: 'Stock inmediato con bonificación por volumen y entrega programada.',
       oldPrice: '$ 15.200',
       newPrice: '$ 12.900',
-      img: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80'
+      img: 'assets/products/p1.jpg'
     },
     {
       productId: 'p4',
@@ -152,7 +152,7 @@ window.VERTICE_DATA = (() => {
       desc: 'Descuento especial por pallet cerrado con descarga directa en obra.',
       oldPrice: '$ 1.350',
       newPrice: '$ 1.150',
-      img: 'https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=800&q=80'
+      img: 'assets/products/p4.jpg'
     },
     {
       productId: 'p10',
@@ -162,7 +162,7 @@ window.VERTICE_DATA = (() => {
       desc: 'Acero certificado con cotización al día y corte técnico a medida.',
       oldPrice: '$ 25.900',
       newPrice: '$ 22.800',
-      img: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80'
+      img: 'assets/products/p10.jpg'
     },
     {
       productId: 'p19',
@@ -172,7 +172,7 @@ window.VERTICE_DATA = (() => {
       desc: 'Máxima rigidez estructural y resistencia anticorrosiva en stock.',
       oldPrice: '$ 18.900',
       newPrice: '$ 16.400',
-      img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80'
+      img: 'assets/products/p19.jpg'
     },
     {
       productId: 'p15',
